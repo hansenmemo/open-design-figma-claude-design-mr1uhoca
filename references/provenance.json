@@ -1,0 +1,19 @@
+{
+  "candidateId": "50346cd3-f2a7-40da-80b5-ccb802fc5eb4",
+  "projectId": "9bd4ff0f-2b49-4155-a137-3db3fc6660f0",
+  "runId": "3c04a840-12f7-43fb-9a3a-f5ccef75a4f2",
+  "conversationId": "7fcb9f6b-a06f-41f7-939f-84decf1a2420",
+  "provenance": {
+    "summary": "Detected from OPEN_DESIGN_GUIDE.md after a successful run.",
+    "detectedAt": 1782704605789
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "OPEN_DESIGN_GUIDE.md",
+      "label": "OPEN_DESIGN_GUIDE.md",
+      "size": 16311,
+      "copied": true
+    }
+  ]
+}
